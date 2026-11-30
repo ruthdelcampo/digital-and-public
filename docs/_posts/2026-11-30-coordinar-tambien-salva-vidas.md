@@ -57,13 +57,13 @@ Hay 45 conferencias sectoriales actualmente en España. Sobre el papel, el Conse
 
 El Ministerio de Política Territorial publica cada año un [informe sobre la actividad de las conferencias sectoriales](https://mptmd.gob.es/content/dam/mpt/politica-territorial/autonomica/DEF%2025%20ORGANOS%20COOPERACI%C3%93N.pdf). En 2025, las 45 conferencias celebraron 108 reuniones de pleno y adoptaron 161 acuerdos. Una de cada cuatro no se reunió ni una sola vez. **El Consejo Interterritorial adoptó por sí solo 57 de esos acuerdos, más de un tercio del total.**
 
-<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-2-acuerdos-2025.png" alt="Acuerdos adoptados en 2025 por las diez conferencias sectoriales con más acuerdos." loading="lazy"></figure>
+<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-2-acuerdos-2025.png?v=2" alt="Acuerdos adoptados en 2025 por las diez conferencias sectoriales con más acuerdos." loading="lazy"></figure>
 
 ## La lección de la pandemia
 
 La pandemia cambió el ritmo de la cooperación territorial, y lo hizo sobre todo en sanidad. Las conferencias sectoriales pasaron de una media de 58 reuniones de pleno al año entre 2011 y 2019 a más de 170 en 2020 y 2021. [Más de la mitad de las de 2020](https://www.mptfp.gob.es/dmsweb/es/portal/prensa/notas_de_prensa/notas/2021/01/20210121CS.pdf.pdf) fueron del Consejo Interterritorial, que en 2021 [se reunió 57 veces](https://www.idpbarcelona.net/docs/public/iccaa/2021/orgmixtos_2021.pdf). Después la actividad bajó y se ha estabilizado en torno a 110 reuniones al año. Las demás conferencias también se reúnen algo más que antes, pero de otra manera. En sanidad, el Estado y las comunidades se reúnen para tomar decisiones de forma conjunta y trabajan juntos entre pleno y pleno. En muchas otras conferencias, la actividad gira sobre todo en torno al reparto de fondos, incluidos los del Plan de Recuperación en estos últimos años.
 
-<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-1-plenos-por-anio.png" alt="Reuniones de pleno de todas las conferencias sectoriales, de 2011 a 2025." loading="lazy"></figure>
+<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-1-plenos-por-anio.png?v=2" alt="Reuniones de pleno de todas las conferencias sectoriales, de 2011 a 2025." loading="lazy"></figure>
 
 La sanidad fue el ámbito que más se movió. Tras la pandemia, el Ministerio y las comunidades autónomas reforzaron su forma de coordinarse y la extendieron a nuevos terrenos. Hasta entonces, la cooperación sanitaria se concentraba en la salud pública, la farmacia, la cartera de servicios y los trasplantes. Lo digital tenía un espacio pequeño: una subcomisión de sistemas de información que, según la [memoria del Consejo de 2019](https://vsf-iwsold-pre-portal.sanidad.gob.es/organizacion/consejoInterterri/docs/actividadCisns19.pdf), se reunió dos veces ese año. En 2025, el ámbito de salud digital celebró unas 510 reuniones. La pandemia dejó esa lección: la coordinación sanitaria también necesitaba una dimensión digital, con estructura propia. Los datos de vigilancia, la vacunación o los certificados dependían de sistemas de información que tenían que entenderse entre sí, y no siempre lo hacían. Durante la crisis se notó la falta de cohesión en ese terreno.
 
@@ -73,7 +73,7 @@ La Comisión de Salud Digital no existía antes de la pandemia. El Consejo Inter
 
 Los plenos son solo la parte visible. La [memoria de actividades del Consejo Interterritorial de 2025](https://www.sanidad.gob.es/fr/organizacion/consejoInterterri/docs/actividadCisns25.pdf) permite ver lo que ocurre por debajo. Según esa memoria, el Consejo y sus comisiones, ponencias y grupos de trabajo celebraron en torno a 1.000 reuniones en 2025. **Unas 510 correspondieron al ámbito de la Comisión de Salud Digital, cerca de la mitad del total.** Le sigue Salud Pública, con 261.
 
-<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-3-cisns-por-ambito.png" alt="Reuniones de 2025 del Consejo Interterritorial y de sus órganos, por ámbito." loading="lazy"></figure>
+<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-3-cisns-por-ambito.png?v=2" alt="Reuniones de 2025 del Consejo Interterritorial y de sus órganos, por ámbito." loading="lazy"></figure>
 
 | Grupo o ponencia del ámbito de Salud Digital | Reuniones en 2025 |
 |---|---:|
@@ -89,7 +89,7 @@ Son más de diez reuniones técnicas por semana, todas las semanas del año, con
 
 Lo llamativo es la comparación con el resto. El propio informe de Política Territorial reconoce que, [por regla general, la mayor parte de los acuerdos](https://mptmd.gob.es/content/dam/mpt/politica-territorial/autonomica/DEF%2025%20ORGANOS%20COOPERACI%C3%93N.pdf) de las conferencias sectoriales versan sobre la distribución territorial de fondos, y que la mitad de los asuntos que se llevan a sus reuniones son consultivos o informativos. Repartir fondos es necesario, pero no es lo mismo que coordinarse para construir algo en común. El informe recoge también las principales comisiones que dependen de cada conferencia. De las conferencias de las que hay datos, 34 tienen como mucho una comisión por debajo del pleno, y solo ocho tienen dos o más. El Consejo Interterritorial tiene once, cada una con sus propias ponencias y grupos de trabajo. 
 
-<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-4-comisiones-por-conferencia.png" alt="Comisiones principales que dependen de cada conferencia sectorial." loading="lazy"></figure>
+<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-4-comisiones-por-conferencia.png?v=2" alt="Comisiones principales que dependen de cada conferencia sectorial." loading="lazy"></figure>
 
 En definitiva, ningún otro ámbito de la cooperación entre administraciones tiene una estructura técnica comparable.
 
