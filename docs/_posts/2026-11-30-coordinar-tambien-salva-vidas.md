@@ -11,25 +11,26 @@ lang: es
 # Coordinar también salva vidas
 
 <style>
-.cv-dek{font-size:1.15em;line-height:1.5;color:#555;border-left:4px solid #257de0;padding:2px 0 2px 16px;margin:0 0 26px}
-.cv-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 30px}
-.cv-stat{background:#f3f7fd;border-radius:10px;padding:14px 16px}
-.cv-stat b{display:block;font-size:2em;line-height:1.1;color:#257de0;font-weight:700}
-.cv-stat span{display:block;font-size:.88em;line-height:1.35;color:#444;margin-top:4px}
-.cv-box{background:#f7f7f8;border-radius:10px;padding:16px 20px;margin:0 0 26px}
-.cv-box p:last-child{margin-bottom:0}
-.cv-box h4{margin:0 0 6px;color:#257de0;font-size:.8em;text-transform:none;letter-spacing:0}
-figure.cv-fig{margin:24px 0 30px}
-figure.cv-fig img{width:100%;height:auto;border:1px solid #eee;border-radius:8px}
-figure.cv-fig figcaption{font-size:.85em;color:#777;margin-top:6px}
-.cv-cards{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:0 0 26px}
-.cv-card{border:1px solid #e4e7ec;border-left:4px solid #257de0;border-radius:8px;padding:14px 18px}
+.cv-dek{font-size:1.2em;line-height:1.5;color:#393939;margin:0 0 28px}
+.cv-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#e5e5e5;border:1px solid #e5e5e5;border-radius:8px;overflow:hidden;margin:0 0 32px}
+.cv-stat{background:#fff;padding:16px 18px}
+.cv-stat b{display:block;font-size:1.9em;line-height:1.1;color:#267CB9;font-weight:700;letter-spacing:-.01em}
+.cv-stat span{display:block;font-size:.85em;line-height:1.4;color:#727272;margin-top:6px}
+.cv-box{background:#f8f8f8;border-radius:8px;padding:18px 20px 4px;margin:0 0 28px}
+.cv-box .cv-label{display:block;margin:0 0 8px;color:#267CB9;font-size:.78em;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+figure.cv-fig{margin:26px 0 32px}
+figure.cv-fig img{display:block;width:100%;height:auto;border:0;padding:0;box-shadow:none}
+.cv-cards{margin:0 0 26px}
+.cv-card{border-left:3px solid #267CB9;padding:2px 0 2px 16px;margin:0 0 18px}
 .cv-card p{margin:0}
-.cv-quote{font-size:1.5em;line-height:1.3;font-weight:700;color:#222;text-align:center;margin:34px 0;padding:22px 10px;border-top:2px solid #257de0;border-bottom:2px solid #257de0}
-.cv-cta{display:block;background:#257de0;color:#fff !important;border-radius:10px;padding:16px 20px;margin:6px 0 30px;text-decoration:none;font-weight:600}
-.cv-cta small{display:block;font-weight:400;opacity:.9;margin-top:2px}
-.cv-close{background:#257de0;color:#fff;border-radius:10px;padding:20px 22px;font-size:1.15em;font-weight:600;margin:30px 0}
-.cv-src{font-size:.85em;color:#777}
+.cv-quote{font-size:1.45em;line-height:1.3;font-weight:700;color:#222;text-align:center;margin:36px 0;padding:20px 0;border-top:1px solid #e5e5e5;border-bottom:1px solid #e5e5e5}
+.cv-quote::before{content:"";display:block;width:40px;height:3px;background:#267CB9;margin:0 auto 14px}
+a.cv-cta{display:block;border:1px solid #267CB9;border-radius:8px;padding:14px 18px;margin:8px 0 32px;text-decoration:none;color:#267CB9;font-weight:700}
+a.cv-cta:hover{background:#f0f6fb}
+a.cv-cta .cv-sub{display:block;font-weight:400;font-size:.88em;color:#727272;margin-top:2px}
+.cv-close{border-left:3px solid #267CB9;padding:4px 0 4px 18px;margin:32px 0;font-size:1.25em;line-height:1.4;font-weight:700;color:#222}
+.cv-src{font-size:.85em;color:#999;border-top:1px solid #e5e5e5;padding-top:14px;margin-top:30px}
+.cv-src em{font-style:normal}
 @media(max-width:480px){.cv-stats{grid-template-columns:minmax(0,1fr)}.cv-quote{font-size:1.25em}}
 </style>
 
@@ -45,7 +46,7 @@ figure.cv-fig figcaption{font-size:.85em;color:#777;margin-top:6px}
 Hace diez días, en Santander, la Comisión de Salud Digital del Sistema Nacional de Salud [aprobó la Estrategia de Salud Digital del SNS 2026-2030](https://www.redaccionmedica.com/innovacion/sanidad-digital/20261120/la-ii-estrategia-de-salud-digital-alumbra-un-acuerdo-codesarrollo-algoritmos-ia-para-todo-el-sns/366205_0.html) y un modelo de acuerdo para que las comunidades autónomas desarrollen conjuntamente algoritmos de inteligencia artificial. Fue una noticia técnica, de las que apenas se comentan fuera del sector. Creo que merece más atención, por lo que dice del valor de coordinarse cuando varias administraciones trabajan en lo mismo.
 
 <div class="cv-box" markdown="1">
-<h4>¿Qué es una conferencia sectorial?</h4>
+<span class="cv-label">¿Qué es una conferencia sectorial?</span>
 
 Para quien no esté familiarizado con la organización del Estado, conviene una aclaración previa. En España, muchas competencias están repartidas entre el Estado y las comunidades autónomas: la sanidad, la educación o los servicios sociales, por ejemplo. Para ponerse de acuerdo existen las **conferencias sectoriales**, que son reuniones periódicas entre el ministro o la ministra de cada materia y los consejeros autonómicos del mismo ámbito. En ellas se aprueban estrategias, se reparten fondos y se acuerdan normas y sistemas comunes. Por debajo de cada conferencia trabajan comisiones y grupos técnicos que preparan esas decisiones. En sanidad, esa conferencia se llama **Consejo Interterritorial del Sistema Nacional de Salud**, y la Comisión de Salud Digital es una de sus comisiones.
 </div>
@@ -56,13 +57,13 @@ Hay 45 conferencias sectoriales actualmente en España. Sobre el papel, el Conse
 
 El Ministerio de Política Territorial publica cada año un [informe sobre la actividad de las conferencias sectoriales](https://mptmd.gob.es/content/dam/mpt/politica-territorial/autonomica/DEF%2025%20ORGANOS%20COOPERACI%C3%93N.pdf). En 2025, las 45 conferencias celebraron 108 reuniones de pleno y adoptaron 161 acuerdos. Una de cada cuatro no se reunió ni una sola vez. **El Consejo Interterritorial adoptó por sí solo 57 de esos acuerdos, más de un tercio del total.**
 
-<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-2-acuerdos-2025.png" alt="Acuerdos adoptados en 2025 por las diez conferencias sectoriales con más acuerdos." loading="lazy"><figcaption>Acuerdos adoptados en 2025 por las diez conferencias sectoriales con más acuerdos.</figcaption></figure>
+<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-2-acuerdos-2025.png" alt="Acuerdos adoptados en 2025 por las diez conferencias sectoriales con más acuerdos." loading="lazy"></figure>
 
 ## La lección de la pandemia
 
 La pandemia cambió el ritmo de la cooperación territorial, y lo hizo sobre todo en sanidad. Las conferencias sectoriales pasaron de una media de 58 reuniones de pleno al año entre 2011 y 2019 a más de 170 en 2020 y 2021. [Más de la mitad de las de 2020](https://www.mptfp.gob.es/dmsweb/es/portal/prensa/notas_de_prensa/notas/2021/01/20210121CS.pdf.pdf) fueron del Consejo Interterritorial, que en 2021 [se reunió 57 veces](https://www.idpbarcelona.net/docs/public/iccaa/2021/orgmixtos_2021.pdf). Después la actividad bajó y se ha estabilizado en torno a 110 reuniones al año. Las demás conferencias también se reúnen algo más que antes, pero de otra manera. En sanidad, el Estado y las comunidades se reúnen para tomar decisiones de forma conjunta y trabajan juntos entre pleno y pleno. En muchas otras conferencias, la actividad gira sobre todo en torno al reparto de fondos, incluidos los del Plan de Recuperación en estos últimos años.
 
-<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-1-plenos-por-anio.png" alt="Reuniones de pleno de todas las conferencias sectoriales, de 2011 a 2025." loading="lazy"><figcaption>Reuniones de pleno de todas las conferencias sectoriales, de 2011 a 2025.</figcaption></figure>
+<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-1-plenos-por-anio.png" alt="Reuniones de pleno de todas las conferencias sectoriales, de 2011 a 2025." loading="lazy"></figure>
 
 La sanidad fue el ámbito que más se movió. Tras la pandemia, el Ministerio y las comunidades autónomas reforzaron su forma de coordinarse y la extendieron a nuevos terrenos. Hasta entonces, la cooperación sanitaria se concentraba en la salud pública, la farmacia, la cartera de servicios y los trasplantes. Lo digital tenía un espacio pequeño: una subcomisión de sistemas de información que, según la [memoria del Consejo de 2019](https://vsf-iwsold-pre-portal.sanidad.gob.es/organizacion/consejoInterterri/docs/actividadCisns19.pdf), se reunió dos veces ese año. En 2025, el ámbito de salud digital celebró unas 510 reuniones. La pandemia dejó esa lección: la coordinación sanitaria también necesitaba una dimensión digital, con estructura propia. Los datos de vigilancia, la vacunación o los certificados dependían de sistemas de información que tenían que entenderse entre sí, y no siempre lo hacían. Durante la crisis se notó la falta de cohesión en ese terreno.
 
@@ -72,7 +73,7 @@ La Comisión de Salud Digital no existía antes de la pandemia. El Consejo Inter
 
 Los plenos son solo la parte visible. La [memoria de actividades del Consejo Interterritorial de 2025](https://www.sanidad.gob.es/fr/organizacion/consejoInterterri/docs/actividadCisns25.pdf) permite ver lo que ocurre por debajo. Según esa memoria, el Consejo y sus comisiones, ponencias y grupos de trabajo celebraron en torno a 1.000 reuniones en 2025. **Unas 510 correspondieron al ámbito de la Comisión de Salud Digital, cerca de la mitad del total.** Le sigue Salud Pública, con 261.
 
-<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-3-cisns-por-ambito.png" alt="Reuniones de 2025 del Consejo Interterritorial y de sus órganos, por ámbito." loading="lazy"><figcaption>Reuniones de 2025 del Consejo Interterritorial y de sus órganos, por ámbito.</figcaption></figure>
+<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-3-cisns-por-ambito.png" alt="Reuniones de 2025 del Consejo Interterritorial y de sus órganos, por ámbito." loading="lazy"></figure>
 
 | Grupo o ponencia del ámbito de Salud Digital | Reuniones en 2025 |
 |---|---:|
@@ -88,11 +89,11 @@ Son más de diez reuniones técnicas por semana, todas las semanas del año, con
 
 Lo llamativo es la comparación con el resto. El propio informe de Política Territorial reconoce que, [por regla general, la mayor parte de los acuerdos](https://mptmd.gob.es/content/dam/mpt/politica-territorial/autonomica/DEF%2025%20ORGANOS%20COOPERACI%C3%93N.pdf) de las conferencias sectoriales versan sobre la distribución territorial de fondos, y que la mitad de los asuntos que se llevan a sus reuniones son consultivos o informativos. Repartir fondos es necesario, pero no es lo mismo que coordinarse para construir algo en común. El informe recoge también las principales comisiones que dependen de cada conferencia. De las conferencias de las que hay datos, 34 tienen como mucho una comisión por debajo del pleno, y solo ocho tienen dos o más. El Consejo Interterritorial tiene once, cada una con sus propias ponencias y grupos de trabajo. 
 
-<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-4-comisiones-por-conferencia.png" alt="Comisiones principales que dependen de cada conferencia sectorial." loading="lazy"><figcaption>Comisiones principales que dependen de cada conferencia sectorial.</figcaption></figure>
+<figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-4-comisiones-por-conferencia.png" alt="Comisiones principales que dependen de cada conferencia sectorial." loading="lazy"></figure>
 
 En definitiva, ningún otro ámbito de la cooperación entre administraciones tiene una estructura técnica comparable.
 
-<a class="cv-cta" href="https://lakehousebox.com/a/TJdTXDGa">Explora los datos en el panel interactivo →<small>Todas las gráficas y la actividad de cada una de las 45 conferencias sectoriales.</small></a>
+<a class="cv-cta" href="https://lakehousebox.com/a/TJdTXDGa">Explora los datos en el panel interactivo →<span class="cv-sub">Todas las gráficas y la actividad de cada una de las 45 conferencias sectoriales.</span></a>
 
 ## Qué hay detrás de esas reuniones
 
@@ -154,7 +155,6 @@ No es falta de voluntad. Coordinar es difícil y exige estructura, tiempo y pers
 
 <div class="cv-close">¿Qué otra capacidad del Estado necesitaría hoy una comisión con estructura técnica que lo sustente?</div>
 
----
 
 <div class="cv-src" markdown="1">
 *Fuentes: Ministerio de Política Territorial y Memoria Democrática, [Informe sobre la actividad de los órganos de cooperación en 2025](https://mptmd.gob.es/content/dam/mpt/politica-territorial/autonomica/DEF%2025%20ORGANOS%20COOPERACI%C3%93N.pdf) y anteriores, y [tablas anuales de reuniones de las conferencias sectoriales](https://mpt.gob.es/en/politica-territorial/autonomica/coop_autonomica/Conf_Sectoriales/Conf_Sect_Reuniones.html); Ministerio de Sanidad, [Memoria de actividades del Consejo Interterritorial del SNS 2025](https://www.sanidad.gob.es/fr/organizacion/consejoInterterri/docs/actividadCisns25.pdf) y [datos de uso de la receta electrónica interoperable 2025](https://www.sanidad.gob.es/va/areas/saludDigital/recetaElectronicaSNS/ANUAL_2025.pdf). Los recuentos de reuniones por ámbito y grupo son elaboración propia sobre la memoria. Datos y gráficos: [panel interactivo](https://lakehousebox.com/a/TJdTXDGa).*
