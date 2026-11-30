@@ -53,7 +53,7 @@ Para quien no esté familiarizado con la organización del Estado, conviene una 
 
 ## El Consejo Interterritorial, la conferencia sectorial que más trabaja
 
-Hay 45 conferencias sectoriales actualmente en España. Sobre el papel, el Consejo Interterritorial es una más. En la práctica, no se parece a ninguna.
+Hay 45 conferencias sectoriales actualmente en España. **Sobre el papel, el Consejo Interterritorial es una más. En la práctica, no se parece a ninguna.**
 
 El Ministerio de Política Territorial publica cada año un [informe sobre la actividad de las conferencias sectoriales](https://mptmd.gob.es/content/dam/mpt/politica-territorial/autonomica/DEF%2025%20ORGANOS%20COOPERACI%C3%93N.pdf). En 2025, las 45 conferencias celebraron 108 reuniones de pleno y adoptaron 161 acuerdos. Una de cada cuatro no se reunió ni una sola vez. **El Consejo Interterritorial adoptó por sí solo 57 de esos acuerdos, más de un tercio del total.**
 
@@ -61,11 +61,11 @@ El Ministerio de Política Territorial publica cada año un [informe sobre la ac
 
 ## La lección de la pandemia
 
-La pandemia cambió el ritmo de la cooperación territorial, y lo hizo sobre todo en sanidad. Las conferencias sectoriales pasaron de una media de 58 reuniones de pleno al año entre 2011 y 2019 a más de 170 en 2020 y 2021. [Más de la mitad de las de 2020](https://www.mptfp.gob.es/dmsweb/es/portal/prensa/notas_de_prensa/notas/2021/01/20210121CS.pdf.pdf) fueron del Consejo Interterritorial, que en 2021 [se reunió 57 veces](https://www.idpbarcelona.net/docs/public/iccaa/2021/orgmixtos_2021.pdf). Después la actividad bajó y se ha estabilizado en torno a 110 reuniones al año. Las demás conferencias también se reúnen algo más que antes, pero de otra manera. En sanidad, el Estado y las comunidades se reúnen para tomar decisiones de forma conjunta y trabajan juntos entre pleno y pleno. En muchas otras conferencias, la actividad gira sobre todo en torno al reparto de fondos, incluidos los del Plan de Recuperación en estos últimos años.
+La pandemia cambió el ritmo de la cooperación territorial, y lo hizo sobre todo en sanidad. Las conferencias sectoriales pasaron de una media de 58 reuniones de pleno al año entre 2011 y 2019 a más de 170 en 2020 y 2021. [Más de la mitad de las de 2020](https://www.mptfp.gob.es/dmsweb/es/portal/prensa/notas_de_prensa/notas/2021/01/20210121CS.pdf.pdf) fueron del Consejo Interterritorial, que en 2021 [se reunió 57 veces](https://www.idpbarcelona.net/docs/public/iccaa/2021/orgmixtos_2021.pdf). Después la actividad bajó y se ha estabilizado en torno a 110 reuniones al año. Las demás conferencias también se reúnen algo más que antes, pero de otra manera. **En sanidad, el Estado y las comunidades se reúnen para tomar decisiones de forma conjunta y trabajan juntos entre pleno y pleno.** En muchas otras conferencias, la actividad gira sobre todo en torno al reparto de fondos, incluidos los del Plan de Recuperación en estos últimos años.
 
 <figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-1-plenos-por-anio.png?v=2" alt="Reuniones de pleno de todas las conferencias sectoriales, de 2011 a 2025." loading="lazy"></figure>
 
-La sanidad fue el ámbito que más se movió. Tras la pandemia, el Ministerio y las comunidades autónomas reforzaron su forma de coordinarse y la extendieron a nuevos terrenos. Hasta entonces, la cooperación sanitaria se concentraba en la salud pública, la farmacia, la cartera de servicios y los trasplantes. Lo digital tenía un espacio pequeño: una subcomisión de sistemas de información que, según la [memoria del Consejo de 2019](https://vsf-iwsold-pre-portal.sanidad.gob.es/organizacion/consejoInterterri/docs/actividadCisns19.pdf), se reunió dos veces ese año. En 2025, el ámbito de salud digital celebró unas 510 reuniones. La pandemia dejó esa lección: la coordinación sanitaria también necesitaba una dimensión digital, con estructura propia. Los datos de vigilancia, la vacunación o los certificados dependían de sistemas de información que tenían que entenderse entre sí, y no siempre lo hacían. Durante la crisis se notó la falta de cohesión en ese terreno.
+La sanidad fue el ámbito que más se movió. Tras la pandemia, el Ministerio y las comunidades autónomas reforzaron su forma de coordinarse y la extendieron a nuevos terrenos. Hasta entonces, la cooperación sanitaria se concentraba en la salud pública, la farmacia, la cartera de servicios y los trasplantes. Lo digital tenía un espacio pequeño: una subcomisión de sistemas de información que, según la [memoria del Consejo de 2019](https://vsf-iwsold-pre-portal.sanidad.gob.es/organizacion/consejoInterterri/docs/actividadCisns19.pdf), se reunió dos veces ese año. En 2025, el ámbito de salud digital celebró unas 510 reuniones. **La pandemia dejó esa lección: la coordinación sanitaria también necesitaba una dimensión digital, con estructura propia.** Los datos de vigilancia, la vacunación o los certificados dependían de sistemas de información que tenían que entenderse entre sí, y no siempre lo hacían. Durante la crisis se notó la falta de cohesión en ese terreno.
 
 La Comisión de Salud Digital no existía antes de la pandemia. El Consejo Interterritorial [acordó crearla el 30 de junio de 2021](https://www.sanidad.gob.es/gl/gabinete/notasPrensa.do?id=5392), en su primera reunión ordinaria presencial desde febrero de 2020, para impulsar la cogobernanza con las comunidades autónomas y la interoperabilidad de los proyectos digitales. 
 
@@ -87,11 +87,11 @@ Los plenos son solo la parte visible. La [memoria de actividades del Consejo Int
 
 Son más de diez reuniones técnicas por semana, todas las semanas del año, con las diecisiete comunidades autónomas, Ceuta, Melilla y el INGESA. Las reuniones miden actividad, no resultados, y los recuentos por grupo son elaboración propia.
 
-Lo llamativo es la comparación con el resto. El propio informe de Política Territorial reconoce que, [por regla general, la mayor parte de los acuerdos](https://mptmd.gob.es/content/dam/mpt/politica-territorial/autonomica/DEF%2025%20ORGANOS%20COOPERACI%C3%93N.pdf) de las conferencias sectoriales versan sobre la distribución territorial de fondos, y que la mitad de los asuntos que se llevan a sus reuniones son consultivos o informativos. Repartir fondos es necesario, pero no es lo mismo que coordinarse para construir algo en común. El informe recoge también las principales comisiones que dependen de cada conferencia. De las conferencias de las que hay datos, 34 tienen como mucho una comisión por debajo del pleno, y solo ocho tienen dos o más. El Consejo Interterritorial tiene once, cada una con sus propias ponencias y grupos de trabajo. 
+Lo llamativo es la comparación con el resto. El propio informe de Política Territorial reconoce que, [por regla general, la mayor parte de los acuerdos](https://mptmd.gob.es/content/dam/mpt/politica-territorial/autonomica/DEF%2025%20ORGANOS%20COOPERACI%C3%93N.pdf) de las conferencias sectoriales versan sobre la distribución territorial de fondos, y que la mitad de los asuntos que se llevan a sus reuniones son consultivos o informativos. **Repartir fondos es necesario, pero no es lo mismo que coordinarse para construir algo en común.** El informe recoge también las principales comisiones que dependen de cada conferencia. De las conferencias de las que hay datos, 34 tienen como mucho una comisión por debajo del pleno, y solo ocho tienen dos o más. El Consejo Interterritorial tiene once, cada una con sus propias ponencias y grupos de trabajo. 
 
 <figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-11-30-coordinar/grafico-4-comisiones-por-conferencia.png?v=2" alt="Comisiones principales que dependen de cada conferencia sectorial." loading="lazy"></figure>
 
-En definitiva, ningún otro ámbito de la cooperación entre administraciones tiene una estructura técnica comparable.
+En definitiva, **ningún otro ámbito de la cooperación entre administraciones tiene una estructura técnica comparable.**
 
 <a class="cv-cta" href="https://lakehousebox.com/a/85lTlJQx">Explora los datos en el dashboard interactivo →<span class="cv-sub">Todas las gráficas y la actividad de cada una de las 45 conferencias sectoriales.</span></a>
 
@@ -120,7 +120,7 @@ Cada uno de estos ejemplos se traduce en algo concreto: un error de medicación 
 
 ## Sostener la sanidad pública
 
-Hay una razón más de fondo. La sanidad pública es una de las mayores virtudes de nuestro país, y afronta retos de sostenibilidad enormes: el envejecimiento de la población, el aumento de las enfermedades crónicas, el coste creciente de los tratamientos y las tecnologías más innovadoras o la falta de profesionales en algunas especialidades y territorios. Ninguna conferencia sectorial puede resolver por sí sola una situación tan compleja. Pero coordinarse es condición necesaria para abordarla de la mejor forma posible: compartir lo que funciona, no reinventar diecisiete veces lo mismo y decidir juntos dónde invertir. Es un instrumento que permite que la sanidad siga siendo uno de los grandes recursos del Estado.
+Hay una razón más de fondo. La sanidad pública es una de las mayores virtudes de nuestro país, y afronta retos de sostenibilidad enormes: el envejecimiento de la población, el aumento de las enfermedades crónicas, el coste creciente de los tratamientos y las tecnologías más innovadoras o la falta de profesionales en algunas especialidades y territorios. Ninguna conferencia sectorial puede resolver por sí sola una situación tan compleja. **Pero coordinarse es condición necesaria para abordarla de la mejor forma posible**: compartir lo que funciona, no reinventar diecisiete veces lo mismo y decidir juntos dónde invertir. Es un instrumento que permite que la sanidad siga siendo uno de los grandes recursos del Estado.
 
 ## Un reconocimiento
 
@@ -130,20 +130,20 @@ Ahora que formo parte de la Dirección General de Salud Digital, lo veo de cerca
 
 ## Lo que queda por hacer
 
-No es un modelo perfecto, y queda mucho por hacer. El reto de los próximos años es que la Comisión de Salud Digital se oriente cada vez más a que cada decisión que se tome tenga un retorno directo en la salud de los ciudadanos y en la sostenibilidad del sistema. Más reuniones no son, por sí mismas, mejores resultados.
+No es un modelo perfecto, y queda mucho por hacer. El reto de los próximos años es que la Comisión de Salud Digital se oriente cada vez más a que cada decisión que se tome tenga un retorno directo en la salud de los ciudadanos y en la sostenibilidad del sistema. **Más reuniones no son, por sí mismas, mejores resultados.**
 
 
 ## No es una cuestión de descentralización
 
-Sería fácil leer todo esto como un argumento a favor o en contra de la descentralización. No es el debate que quiero plantear. Creo que la lección es otra: cuando varias organizaciones públicas trabajan en lo mismo, coordinarse es lo que permite que los recursos rindan más, sea quien sea el titular de la competencia.
+Sería fácil leer todo esto como un argumento a favor o en contra de la descentralización. No es el debate que quiero plantear. Creo que la lección es otra: **cuando varias organizaciones públicas trabajan en lo mismo, coordinarse es lo que permite que los recursos rindan más, sea quien sea el titular de la competencia.**
 
-Lo demuestra que el problema existe también dentro de la propia Administración General del Estado, donde no hay competencias repartidas. Los ministerios hacen cosas muy parecidas: elaboran normas, contratan, gestionan personal, atienden a ciudadanos, mantienen sistemas, notifican, custodian datos. Y, sin embargo, cada uno resuelve muchas de esas tareas por su cuenta. En muchas ocasiones, reinventamos la rueda una y otra vez. Y cuando hay un nuevo gobierno y una reestructuración de Ministerios, esto se vuelve a repetir.
+Lo demuestra que el problema existe también dentro de la propia Administración General del Estado, donde no hay competencias repartidas. Los ministerios hacen cosas muy parecidas: elaboran normas, contratan, gestionan personal, atienden a ciudadanos, mantienen sistemas, notifican, custodian datos. Y, sin embargo, cada uno resuelve muchas de esas tareas por su cuenta. **En muchas ocasiones, reinventamos la rueda una y otra vez.** Y cuando hay un nuevo gobierno y una reestructuración de Ministerios, esto se vuelve a repetir.
 
 Bien organizada, la coordinación da lo mejor de los dos mundos: cada organización conserva su agilidad y su capacidad de decidir sobre lo suyo, y gana las sinergias de trabajar en red, en la que lo que una construye lo aprovechan todas, se comparten estándares y nadie resuelve solo un problema que comparte con los demás.
 
 ## Una sola Administración
 
-Para el ciudadano, al final, solo hay una Administración. No distingue entre el ministerio que le pide un dato y la consejería que ya lo tiene. Por eso la coordinación, entre ministerios y entre el Estado y las comunidades autónomas, marca la diferencia entre un Estado que funciona como un todo y uno que funciona a trozos.
+**Para el ciudadano, al final, solo hay una Administración.** No distingue entre el ministerio que le pide un dato y la consejería que ya lo tiene. Por eso la coordinación, entre ministerios y entre el Estado y las comunidades autónomas, **marca la diferencia entre un Estado que funciona como un todo y uno que funciona a trozos.**
 
 La pandemia hizo posible que esta forma de trabajar se instaurara en la salud digital. Se echó en falta la coordinación, y se construyó. Lo que falta ahora es que ocurra lo mismo en otros ámbitos, sin necesidad de otra crisis que lo provoque. Algunos ejemplos:
 
@@ -152,7 +152,7 @@ La pandemia hizo posible que esta forma de trabajar se instaurara en la salud di
 - **La contratación.** Todos los ministerios y organismos contratan, y muchos contratan lo mismo. Aquí ya hay un buen ejemplo: la Dirección General de Racionalización y Centralización de la Contratación, del Ministerio de Hacienda, negocia acuerdos marco para toda la Administración del Estado, a los que también pueden [adherirse comunidades autónomas y entidades locales](https://boe.es/buscar/act.php?id=BOE-A-2026-10307). Es exactamente la lógica de compartir esfuerzos. Pero todavía queda mucho por mejorar, sobre todo en la contratación de tecnología, donde cada ministerio sigue definiendo, licitando y gestionando por su cuenta contratos muy parecidos. Hay mucho margen para coordinarse más, en red y con estructura estable.
 - **La política de datos e IA.** Cualquier reglamento europeo sobre datos o inteligencia artificial afecta a la vez a ministerios y comunidades autónomas. Aplicarlo bien exige coordinación técnica y una estructura estable que lo sostenga, como la que la sanidad ya tiene.
 
-No es falta de voluntad. Coordinar es difícil y exige estructura, tiempo y personas dedicadas a ello. La salud digital demuestra que se puede hacer.
+No es falta de voluntad. Coordinar es difícil y exige estructura, tiempo y personas dedicadas a ello. **La salud digital demuestra que se puede hacer.**
 
 <div class="cv-close">¿Qué otra capacidad del Estado necesitaría hoy una comisión con estructura técnica que lo sustente?</div>
 
