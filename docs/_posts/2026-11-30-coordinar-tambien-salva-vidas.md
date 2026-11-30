@@ -93,7 +93,7 @@ Lo llamativo es la comparación con el resto. El propio informe de Política Ter
 
 En definitiva, ningún otro ámbito de la cooperación entre administraciones tiene una estructura técnica comparable.
 
-<a class="cv-cta" href="https://lakehousebox.com/a/TJdTXDGa">Explora los datos en el panel interactivo →<span class="cv-sub">Todas las gráficas y la actividad de cada una de las 45 conferencias sectoriales.</span></a>
+<a class="cv-cta" href="https://lakehousebox.com/a/85lTlJQx">Explora los datos en el dashboard interactivo →<span class="cv-sub">Todas las gráficas y la actividad de cada una de las 45 conferencias sectoriales.</span></a>
 
 ## Qué hay detrás de esas reuniones
 
@@ -157,5 +157,5 @@ No es falta de voluntad. Coordinar es difícil y exige estructura, tiempo y pers
 
 
 <div class="cv-src" markdown="1">
-*Fuentes: Ministerio de Política Territorial y Memoria Democrática, [Informe sobre la actividad de los órganos de cooperación en 2025](https://mptmd.gob.es/content/dam/mpt/politica-territorial/autonomica/DEF%2025%20ORGANOS%20COOPERACI%C3%93N.pdf) y anteriores, y [tablas anuales de reuniones de las conferencias sectoriales](https://mpt.gob.es/en/politica-territorial/autonomica/coop_autonomica/Conf_Sectoriales/Conf_Sect_Reuniones.html); Ministerio de Sanidad, [Memoria de actividades del Consejo Interterritorial del SNS 2025](https://www.sanidad.gob.es/fr/organizacion/consejoInterterri/docs/actividadCisns25.pdf) y [datos de uso de la receta electrónica interoperable 2025](https://www.sanidad.gob.es/va/areas/saludDigital/recetaElectronicaSNS/ANUAL_2025.pdf). Los recuentos de reuniones por ámbito y grupo son elaboración propia sobre la memoria. Datos y gráficos: [panel interactivo](https://lakehousebox.com/a/TJdTXDGa).*
+*Fuentes: Ministerio de Política Territorial y Memoria Democrática, [Informe sobre la actividad de los órganos de cooperación en 2025](https://mptmd.gob.es/content/dam/mpt/politica-territorial/autonomica/DEF%2025%20ORGANOS%20COOPERACI%C3%93N.pdf) y anteriores, y [tablas anuales de reuniones de las conferencias sectoriales](https://mpt.gob.es/en/politica-territorial/autonomica/coop_autonomica/Conf_Sectoriales/Conf_Sect_Reuniones.html); Ministerio de Sanidad, [Memoria de actividades del Consejo Interterritorial del SNS 2025](https://www.sanidad.gob.es/fr/organizacion/consejoInterterri/docs/actividadCisns25.pdf) y [datos de uso de la receta electrónica interoperable 2025](https://www.sanidad.gob.es/va/areas/saludDigital/recetaElectronicaSNS/ANUAL_2025.pdf). Los recuentos de reuniones por ámbito y grupo son elaboración propia sobre la memoria. Datos y gráficos: [panel interactivo](https://lakehousebox.com/a/85lTlJQx).*
 </div>
