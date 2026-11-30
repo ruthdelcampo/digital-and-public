@@ -154,7 +154,7 @@ La pandemia hizo posible que esta forma de trabajar se instaurara en la salud di
 
 No es falta de voluntad. Coordinar es difícil y exige estructura, tiempo y personas dedicadas a ello. **La salud digital demuestra que se puede hacer.**
 
-<div class="cv-close">¿Qué otra capacidad del Estado necesitaría hoy una comisión con estructura técnica que lo sustente?</div>
+<div class="cv-close">¿Qué otras capacidades del Estado necesitan hoy una comisión con estructura técnica que la sustente?</div>
 
 
 <div class="cv-src" markdown="1">
