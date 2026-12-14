@@ -72,7 +72,7 @@ Y el margen para detectarlas se ha estrechado. Con los datos públicos del catá
 
 ## Cumplir no es enterarse
 
-España tiene una base sólida. El Esquema Nacional de Seguridad (ENS) fija qué medidas debe aplicar cada organismo según la importancia de sus sistemas, y el Centro Criptológico Nacional (CCN) acompaña con guías, herramientas, alertas y un equipo de respuesta. Es un modelo reconocido en Europa.
+El Esquema Nacional de Seguridad (ENS) fija qué medidas debe aplicar cada organismo según la importancia de sus sistemas, y el Centro Criptológico Nacional (CCN) acompaña con guías, herramientas, alertas y un equipo de respuesta. Es un modelo reconocido en Europa.
 
 Pero conviene ser claros sobre lo que el ENS garantiza y lo que no. **Un sistema puede estar certificado en categoría alta, con todas sus medidas implantadas y auditadas, y aun así tener a alguien dentro sin saberlo.** Basta con un fallo que se publicó ayer y aún no se ha parcheado, o con unas credenciales robadas antes del parche. La certificación dice que las medidas existían cuando se auditó. No dice que nadie haya entrado desde entonces.
 
@@ -89,8 +89,6 @@ La Administración no es un blanco más. Según ENISA, en 2025 fue el sector má
 <div class="cv-quote">El ENS asegura que tenemos los deberes hechos. No asegura que nos enteremos a tiempo.</div>
 
 ## Qué haría falta
-
-Hay además una idea que conviene matizar: «el CCN nos cubre». El CCN avisa, orienta y apoya. Pero quien tiene que parchear un servidor esa misma tarde, cambiar unas credenciales o revisar si alguien entró es cada organismo, con sus propios equipos. Y reforzar y renovar esos equipos técnicos es uno de los grandes retos compartidos de todas las administraciones.
 
 Si el tiempo de reacción se mide en horas y lo peligroso es lo que no se ve, la respuesta tiene que cambiar de escala. Algunas ideas para la conversación:
 
