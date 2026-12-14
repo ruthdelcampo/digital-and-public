@@ -54,7 +54,7 @@ El 13 de noviembre, el FBI alertó de que se estaba usando contra organizaciones
 
 Lo relevante no es la herramienta en sí, sino lo que representa: **atacar ya no requiere un equipo experto ni semanas de trabajo. Basta una herramienta gratuita y unas horas.**
 
-## Lo que vemos ya es mucho
+## Los datos confirman la magnitud del problema
 
 Desde el verano, las brechas de datos se han disparado. La Agencia Española de Protección de Datos (AEPD) publica cada mes cuántas le notifican las organizaciones, públicas y privadas. En todo 2025 recibió 2.765. **Entre enero y octubre de 2026, 7.094: más del triple que en el mismo periodo del año anterior.** Solo en octubre fueron 1.576, frente a 289 en octubre de 2025, y en ocho de cada diez el origen fue externo. Las organizaciones públicas, que notificaban unas 40 brechas al mes en 2025, notifican de media unas 70 en 2026.
 
