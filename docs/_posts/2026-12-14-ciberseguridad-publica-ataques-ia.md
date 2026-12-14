@@ -72,7 +72,7 @@ Y el margen para detectarlas se ha estrechado. Con los datos públicos del catá
 
 <figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-12-14-ciberseguridad/grafico-2-dias-explotacion.png" alt="Mediana de días entre la publicación de una vulnerabilidad y su explotación conocida, de 2022 a 2026." loading="lazy"></figure>
 
-## Cumplir no es enterarse
+## Cumplir el ENS es el punto de partida; vigilar y reaccionar, la verdadera prueba
 
 El Esquema Nacional de Seguridad (ENS) fija qué medidas debe aplicar cada organismo según la importancia de sus sistemas, y el Centro Criptológico Nacional (CCN) acompaña con guías, herramientas, alertas y un equipo de respuesta. Es un modelo reconocido en Europa.
 
