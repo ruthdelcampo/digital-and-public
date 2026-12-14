@@ -34,10 +34,10 @@ a.cv-cta .cv-sub{display:block;font-weight:400;font-size:.88em;color:#727272;mar
 <p class="cv-dek">Un día entre el parche y el ataque, brechas de datos que se triplican y una Administración en primera línea. Cumplir sigue siendo imprescindible, pero ya no basta para enterarse.</p>
 
 <div class="cv-stats">
-<div class="cv-stat"><b>1 día</b><span>pasó entre el parche de NemesIIS y su entrada en el catálogo de vulnerabilidades explotadas</span></div>
-<div class="cv-stat"><b>7.094</b><span>brechas de datos notificadas a la AEPD entre enero y octubre de 2026, el triple que un año antes</span></div>
-<div class="cv-stat"><b>5 días</b><span>tarda hoy, en mediana, un fallo publicado en ser explotado; en 2022 eran 42</span></div>
-<div class="cv-stat"><b>31,8 %</b><span>de los incidentes de 2025 en Europa afectaron a la Administración pública, el sector más atacado</span></div>
+<div class="cv-stat"><b>×3</b><span>brechas de datos notificadas a la AEPD en 2026 frente a 2025</span></div>
+<div class="cv-stat"><b>×8</b><span>más rápido se explota hoy un fallo publicado que en 2022: de 42 días a 5</span></div>
+<div class="cv-stat"><b>×2</b><span>incidentes gestionados por el CCN-CERT en el sector público en 2025 frente a 2023</span></div>
+<div class="cv-stat"><b>1 día</b><span>pasó entre el parche de NemesIIS y su explotación conocida</span></div>
 </div>
 
 El 8 de diciembre, Microsoft publicó una actualización de seguridad para .NET Framework. Corregía un fallo grave en ASP.NET clásico, la tecnología con la que todavía funcionan muchas aplicaciones web, también en la Administración: un atacante podía hacer que el servidor ejecutara código propio. Lo han bautizado NemesIIS.
@@ -81,6 +81,8 @@ Hay un segundo problema, menos visible. Ante una vulnerabilidad grave sin parche
 La Administración no es un blanco más. Según ENISA, en 2025 fue el sector más afectado de Europa, con casi un tercio de todos los incidentes, y las entidades locales concentran casi tantos como las centrales. En España, el CCN-CERT gestionó 211.478 incidentes en el sector público en 2025, el doble que dos años antes.
 
 <figure class="cv-fig"><img src="{{ site.baseurl }}/assets/img/2026-12-14-ciberseguridad/grafico-3-sectores-enisa.png" alt="Porcentaje de los incidentes de 2025 en la Unión Europea por sector: la Administración pública, con el 31,8 %, es el primero." loading="lazy"></figure>
+
+<figure class="cv-fig"><a href="https://lakehousebox.com/a/wTnY713u"><img src="{{ site.baseurl }}/assets/img/2026-12-14-ciberseguridad/panel-lakehousebox.png" alt="Panel interactivo en LakehouseBox con las cifras clave: 3,1 veces más brechas notificadas, explotación 8 veces más rápida, el doble de incidentes en el sector público y 3,7 veces más ataques a la Administración que al segundo sector." loading="lazy"></a></figure>
 
 <a class="cv-cta" href="https://lakehousebox.com/a/wTnY713u">Explora los datos en el dashboard interactivo →<span class="cv-sub">Brechas notificadas, incidentes del CCN-CERT, vulnerabilidades explotadas y sectores más atacados.</span></a>
 
