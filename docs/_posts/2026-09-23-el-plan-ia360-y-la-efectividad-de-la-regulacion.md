@@ -39,7 +39,7 @@ Tenemos, por tanto, un derecho reconocido por tres leyes, una plataforma que fun
 
 ## Contar con la norma es solo el primer paso
 
-Las razones pueden ser varias. El reglamento que regula la expedición del DNI, de diciembre de 2005, es anterior a la Ley 11/2007 y sigue enumerando ambos documentos entre los requisitos de la primera expedición. Puede que la información de la web oficial de la Policía no esté actualizada, o que en la comisaría a la que acudí no funcionara el sistema.
+Las razones pueden ser varias. El [reglamento vigente del DNI](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601), de abril de 2025, ya establece que los documentos de la primera expedición se recaben electrónicamente, salvo que la persona se oponga, y que solo se le pidan de forma excepcional. Mantiene una salvedad transitoria: quien aún no tenga registro individual en el nuevo Registro Civil debe aportar la certificación literal de nacimiento. Puede que la información de la web oficial de la Policía no esté actualizada, o que en la comisaría a la que acudí no funcionara el sistema.
 
 **Pero hay una cuestión de la que no se habla lo suficiente: que la norma esté publicada y que la plataforma exista no significa que la implementación sea efectiva.** El problema queda en los espacios entre organismos: cada uno puede haber cumplido su parte sin que se haya resuelto el conjunto porque nadie está supervisando el conjunto.
 

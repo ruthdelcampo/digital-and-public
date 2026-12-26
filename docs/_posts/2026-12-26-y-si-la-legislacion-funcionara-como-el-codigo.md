@@ -49,7 +49,7 @@ En ciberseguridad ese trabajo sí tiene nombre. El Centro Criptológico Nacional
 
 ## Una tarea para una legislatura
 
-Hasta hace poco, leer miles de normas a la vez era imposible. Ya no lo es. Y tampoco hace falta crear un gran organismo, porque **hay un buen sitio donde empezar: el BOE**.
+Leer miles de normas a la vez siempre ha sido muy difícil. Con la IA es más factible. Y tampoco hace falta crear un gran organismo, porque **hay un buen sitio donde empezar: el BOE**.
 
 Quien consulta una norma en su web ve si está en vigor o derogada, lee el texto actualizado y encuentra qué normas la modificaron y a cuáles modificó ella. Además, todo está en datos abiertos. Es un trabajo excelente, y es justo la base que hace falta: en informática lo llamaríamos el repositorio y el control de versiones. Falta el paso siguiente, que alguien use esa base para buscar los fallos.
 
